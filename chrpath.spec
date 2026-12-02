@@ -1,10 +1,10 @@
 Summary:	Dynamic library load path (rpath) alterer
 Name:		chrpath
 Version:	0.18
-Release:	2
+Release:	3
 Group:		Development/Other
 License:	GPLv2
-Url:		https://alioth.debian.org/projects/chrpath/
+Url:		https://codeberg.org/pere/chrpath
 Source0:	http://cdn-fastly.deb.debian.org/debian/pool/main/c/chrpath/%{name}_%{version}.orig.tar.gz
 
 BuildRequires:	autoconf
